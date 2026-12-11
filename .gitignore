@@ -1,0 +1,50 @@
+# Dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Native builds
+ios/
+android/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Metro & TypeScript
+.metro-health-check*
+*.tsbuildinfo
+
+# Logs
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.pem
+
+# Runtime Backend DB & Python Cache
+backend/data/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.log
+
+# Internal Agent / Scratch
+.aevum/
+.agents/
+test-results/
+playwright-report/

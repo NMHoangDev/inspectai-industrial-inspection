@@ -1,0 +1,49 @@
+{
+  "expo": {
+    "name": "InspectAI",
+    "slug": "inspectai-industrial",
+    "version": "1.0.0",
+    "orientation": "default",
+    "scheme": "inspectai",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": false,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.inspectai.industrial",
+      "infoPlist": {
+        "NSCameraUsageDescription": "InspectAI uses the camera to capture industrial components for AI visual defect detection.",
+        "NSPhotoLibraryUsageDescription": "InspectAI accesses your photo library to inspect industrial specimen imagery."
+      }
+    },
+    "android": {
+      "package": "com.inspectai.industrial",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_MEDIA_IMAGES"
+      ]
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow InspectAI to capture industrial equipment photos for AI defect inspection."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow InspectAI to import specimen images from your photo library."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": false,
+      "tsconfigPaths": true
+    }
+  }
+}
